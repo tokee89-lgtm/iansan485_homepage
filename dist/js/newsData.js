@@ -1,5 +1,15 @@
 const newsData = [
   {
+    "id": 123,
+    "category": "안산시지회 뉴스",
+    "title": "안산의 힘! 사랑의 힘 김장나눔",
+    "date": "2026.12.02",
+    "image": "https://blogthumb.pstatic.net/MjAyNjEyMDNfNjAg/MDAxNzk2MjU0MDA5NTY4.jXviRd_GXA-4u56qJflkt2x4pWQhFUO76m-GZ_KR61Ig.9Eep3kp_cnRgqv6RKWVluPf_I4vGnS7Jwn-0x50CGO4g.JPEG/935654024_122148221757206201_2504960520420580835_n.jpg?type=s3",
+    "summary": "(사)경기도지체장애인협회 안산시지회(지회장 김재활)는 지난 11월 30일, 「안산의 힘! 사랑의 힘 김장나눔」행사에 함께했습니다. 정성껏 마련해 주신 김장김치는 안산시지회 회원분들께 소중히 전달하였습니다. 행사 준비...",
+    "content": "(사)경기도지체장애인협회 안산시지회(지회장 김재활)는 지난 11월 30일, 「안산의 힘! 사랑의 힘 김장나눔」행사에 함께했습니다. 정성껏 마련해 주신 김장김치는 안산시지회 회원분들께 소중히 전달하였습니다. 행사 준비부터 따뜻한 나눔까지, 애써주신 \"안산의힘\" 회원 여러분께 진심으로 감사드립니다. 여러분의 소중한 마음이 우리 지체장애인 어르신들에게 큰 기쁨과 따뜻한 겨울 선물이 되었습니다. 한 해의 끝자락, 나눔으로 함께해 주셔서 감사드리며 새해에도 건강과 행복이 가득하시길 바랍니다. <img src=\"https://blogthumb.pstatic.net/MjAyNjEyMDNfNjAg/MDAxNzk2MjU0MDA5NTY4.jXviRd_GXA-4u56qJflkt2x4pWQhFUO76m-GZ_KR61Ig.9Eep3kp_cnRgqv6RKWVluPf_I4vGnS7Jwn-0x50CGO4g.JPEG/935654024_122148221757206201_2504960520420580835_n.jpg?type=s3\" /><br><img src=\"images/blog/blog_7263e9ca4faf.jpg\"><br><img src=\"images/blog/blog_60732cfc7c73.jpg\"><br><img src=\"images/blog/blog_fe0e50137630.jpg\"><br><img src=\"images/blog/blog_783d0fdc906a.jpg\"><br><img src=\"images/blog/blog_a7bbe4ea0d31.jpg\"><br><img src=\"images/blog/blog_05bf12596fb9.jpg\"><br><img src=\"images/blog/blog_3d4469026048.jpg\"><br><img src=\"images/blog/blog_3f69dbba31c5.jpg\"><br><img src=\"images/blog/blog_eb73b4cb120a.jpg\">",
+    "link": "https://blog.naver.com/iansan485/224502186557?fromRss=true&trackingCode=rss"
+  },
+  {
     "id": 122,
     "category": "안산시지회 뉴스",
     "title": "장애인복지예산 삭감 반대 궐기대회(26.11.20)",
