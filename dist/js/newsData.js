@@ -1,5 +1,15 @@
 const newsData = [
   {
+    "id": 124,
+    "category": "장애어르신 쉼마루",
+    "title": "2026년 장애어르신 쉼마루 성과보고 및 송년회",
+    "date": "2026.12.16",
+    "image": "https://blogthumb.pstatic.net/MjAyNjEyMTZfMjIz/MDAxNzk3NDEyMjgxNTk1.jClS9agxm3s9Vao9r8KADIGJN_aGMpHZC2Gk_v4c_N8g.j5uqjobDYpP4wxFG_Qkh8K-vl52Whl-le2JcKDLBWRwg.JPEG/900_FB_IMG_1797411808526.jpg?type=s3",
+    "summary": "(사)경기도지체장애인협회 안산시지회(지회장 김재활)는 2026년 12월 16일(수) 한양대학교 에리카 컨벤션에서 를 개최하였습니다. 오늘 성과보고 및 송년회에서는, 지체 장애어르신 쉼마루를 위해 헌신해주신 분들께 도...",
+    "content": "(사)경기도지체장애인협회 안산시지회(지회장 김재활)는 2026년 12월 16일(수) 한양대학교 에리카 컨벤션에서 <2026년 장애어르신 쉼마루 성과보고 및 송년회>를 개최하였습니다. 오늘 성과보고 및 송년회에서는, 지체 장애어르신 쉼마루를 위해 헌신해주신 분들께 도지사 표창(김재활 지회장) 및 도의장 표창(박춘지, 이서연, 최경미)을 수상하였으며, 긴 세월 안산시지회를 위해 헌신해주신 분들을 위한 공로패(한치영 후원회장, 나병국 수석부회장, 박춘지 부회장, 이지현 팀장) 전달 시간도 가졌습니다. 단순히 한 해를 마무리하는 자리가 아니라 함께한 시간의 소중함을 나누고, 서로에게 감사의 마음을 전하는 자리가 되었습니다. 또....... <img src=\"https://blogthumb.pstatic.net/MjAyNjEyMTZfMjIz/MDAxNzk3NDEyMjgxNTk1.jClS9agxm3s9Vao9r8KADIGJN_aGMpHZC2Gk_v4c_N8g.j5uqjobDYpP4wxFG_Qkh8K-vl52Whl-le2JcKDLBWRwg.JPEG/900_FB_IMG_1797411808526.jpg?type=s3\" /><br><img src=\"images/blog/blog_b728cc61539c.jpg\"><br><img src=\"images/blog/blog_d06513400237.jpg\"><br><img src=\"images/blog/blog_010a41b5073b.jpg\"><br><img src=\"images/blog/blog_7787db15acc4.jpg\"><br><img src=\"images/blog/blog_a294a243d6a2.jpg\"><br><img src=\"images/blog/blog_64bdff6876d6.jpg\"><br><img src=\"images/blog/blog_7f26d7851fbf.jpg\"><br><img src=\"images/blog/blog_3fca909e94ef.jpg\"><br><img src=\"images/blog/blog_b501a29b16e3.jpg\"><br><img src=\"images/blog/blog_903a1abce3b3.jpg\"><br><img src=\"images/blog/blog_7b3dc224c309.jpg\"><br><img src=\"images/blog/blog_512f97fcbe49.jpg\"><br><img src=\"images/blog/blog_b52f84e23b61.jpg\"><br><img src=\"images/blog/blog_f8959fc438e4.jpg\"><br><img src=\"images/blog/blog_25266741c8a3.jpg\"><br><img src=\"images/blog/blog_fa6c476268d8.jpg\"><br><img src=\"images/blog/blog_70fae537f32b.jpg\"><br><img src=\"images/blog/blog_9d099a06513a.jpg\"><br><img src=\"images/blog/blog_be400f6c0c74.jpg\"><br><img src=\"images/blog/blog_43d5114d546f.jpg\"><br><img src=\"images/blog/blog_a243ba7820b6.jpg\"><br><img src=\"images/blog/blog_45312cca6e1a.jpg\"><br><img src=\"images/blog/blog_7f44e3e82cb3.jpg\"><br><img src=\"images/blog/blog_b60e0d5d6ece.jpg\"><br><img src=\"images/blog/blog_d73c2584061c.jpg\"><br><img src=\"images/blog/blog_6cae3902fb89.jpg\"><br><img src=\"images/blog/blog_91c8f8a3bd98.jpg\">",
+    "link": "https://blog.naver.com/iansan485/224519184153?fromRss=true&trackingCode=rss"
+  },
+  {
     "id": 123,
     "category": "안산시지회 뉴스",
     "title": "안산의 힘! 사랑의 힘 김장나눔",
